@@ -1,2 +1,6 @@
-# Quant-Research-08-FX-Carry-and-Stress
-FX carry proxies and funding stress.
+# FX Carry and Funding Stress | R08
+Run `python run.py` (standard library), or `python run.py --cache /path/to/fred-csvs`. Dates, API endpoints and retrieval hashes are saved with results. No raw commercial market observations are bundled.
+
+At each common month-end, rank euro, sterling and yen on rate spread against USD using two-month-lagged OECD short-term rates and FEDFUNDS. Compare high-minus-low normalized USD-log spot movements next month, adding one twelfth of the annual-rate difference as a carry proxy. Subtracting the same USD rate does not affect the ranking or spread of spreads. Use the latest weekly STLFSI4 observation ending at least 14 calendar days before formation to classify positive stress versus nonpositive. Tests enforce complete currency alignment, conservative chronology, quote orientation by series metadata, positive/finite levels through log checks, finite scores and nonnegative spread difference.
+
+**Limitations:** delay is a conservative proxy, not a real-time vintage reconstruction. FRED may revise values. STLFSI4 is broad financial stress, not direct funding cost; a positive value is a descriptive classification. OECD instruments and FEDFUNDS are not matched contract maturities. Excludes forward basis, rollover, borrowing constraints, mark-to-market conventions and costs. Combined proxy cannot be traded and is not investment advice. Small, unequal stress groups do not establish causation.

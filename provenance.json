@@ -1,0 +1,34 @@
+{
+  "DEXUSEU.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "6fced3350e3bed957a9890f03b14804c0cfc9fc2a9f643a9368682743bed8cb4"
+  },
+  "DEXUSUK.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSUK&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "246793e66bec835d94222976b45f1d2dc707562a7ce57b7fe0b3c48ea69ade3e"
+  },
+  "DEXJPUS.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "70645a7884d1246256d918e560baae74ba1cdee795b631dae3163669833b2d45"
+  },
+  "IRSTCI01EZM156N.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01EZM156N&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "4d3c26f64096d0f647dcbd951279f1b94dcfac34a0e1f14772fcbcc312d95ba9"
+  },
+  "IRSTCI01GBM156N.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01GBM156N&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "801657d5dc0e8ef2d0f6fab9d5f7a38a10121d929510d80aab5440c1c8c7b1f2"
+  },
+  "IRSTCI01JPM156N.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPM156N&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "7c9ed64e1957666119b11cfd276834adefa6b7a909ada3e0f192bec9e4b524d8"
+  },
+  "FEDFUNDS.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "7d632370c6b3d57a8cbbb41144eab901150b87eb53d935e295b9ec09e1ef7311"
+  },
+  "STLFSI4.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "51c7e06f9e2acd5c9fd013ac13e267656f3edcc73ac2987b471856c908dabb58"
+  }
+}
